@@ -14,7 +14,7 @@
 using namespace std;
 
 class Piano {
-public:
+   public:
     Piano() {
         initscr();
         cbreak();
@@ -60,8 +60,7 @@ public:
 
             if (tuneNumber >= 0 && tuneNumber <= 9) {
                 threads.push_back(thread(playTune, tuneNumber));
-            }
-            else {
+            } else {
                 mvprintw(15, 0, "Invalid tune number. Please enter a number from 0 to 9.");
                 refresh();
             }
@@ -72,7 +71,7 @@ public:
         }
     }
 
-private:
+   private:
     void printPiano() {
         mvprintw(0, 0, "=============================================================================");
         mvprintw(1, 0, "|-------------------------------[Keyboard Piano]----------------------------|");
@@ -121,7 +120,5 @@ int main() {
     }
     return 0;
 }
-
-
 
 // For compilation use "g++ -o piano piano.cpp -I/usr/include/SDL2 -L/usr/lib/x86_64-linux-gnu -lSDL2 -lSDL2_mixer -lncurses"

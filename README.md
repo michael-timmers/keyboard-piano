@@ -2,6 +2,11 @@
 
 Keyboard Piano is a simple command-line piano program that allows you to play tunes using your computer keyboard. It uses the SDL and SDL_mixer libraries to provide audio playback and a basic piano interface.
 
+## Michael's Features to add.
+- enable multiple notes at once
+- get sound files from (here)[https://theremin.music.uiowa.edu/MISguitar.html]
+- add ability to change to different modes. e.g. volume, octives, keys.
+
 ## Features
 
 - Play tunes using your computer keyboard.
